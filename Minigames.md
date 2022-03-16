@@ -1,1 +1,0 @@
-This page is a list of Minecraft Minigames published and downloadable to MultiMine
